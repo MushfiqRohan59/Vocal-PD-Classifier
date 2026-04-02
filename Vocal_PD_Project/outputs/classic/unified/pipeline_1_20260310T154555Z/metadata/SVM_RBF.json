@@ -1,0 +1,146 @@
+{
+  "model_name": "SVM_RBF",
+  "artifact_path": "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T154555Z\\models\\SVM_RBF.joblib",
+  "shap_dir": "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T154555Z\\shap\\SVM_RBF",
+  "feature_columns": [
+    "MFCC1",
+    "MFCC2",
+    "MFCC3",
+    "MFCC4",
+    "MFCC5",
+    "MFCC6",
+    "MFCC7",
+    "MFCC8",
+    "MFCC9",
+    "MFCC10",
+    "MFCC1_var",
+    "MFCC2_var",
+    "MFCC3_var",
+    "MFCC4_var",
+    "MFCC5_var",
+    "MFCC6_var",
+    "MFCC7_var",
+    "MFCC8_var",
+    "MFCC9_var",
+    "MFCC10_var",
+    "lpcv_lpc1",
+    "lpcv_lpc2",
+    "lpcv_lpc3",
+    "lpcv_lpc4",
+    "lpcv_lpc5",
+    "lpcv_lpc6",
+    "lpcv_lpc7",
+    "lpcv_lpc8",
+    "lpcv_lpc9",
+    "lpcv_lpc10",
+    "jitter_local",
+    "shimmer_local",
+    "hnr",
+    "f0_mean",
+    "f0_std",
+    "f0_median",
+    "f0_iqr",
+    "rms_mean",
+    "zcr_mean",
+    "flo_hz",
+    "fhi_hz",
+    "jitter_abs",
+    "mdvp_rap",
+    "mdvp_rpq",
+    "dfa",
+    "ppe",
+    "spread1",
+    "spread2",
+    "rpde",
+    "d2",
+    "mdvp_apq",
+    "voiced_duration_sec",
+    "voiced_ratio"
+  ],
+  "use_age": false,
+  "use_sex": false,
+  "score_type": "predict_proba",
+  "selected_threshold": 0.26,
+  "threshold_metric": "f2",
+  "grid_refit_metric": "roc_auc",
+  "best_params": {
+    "clf__C": 1.0,
+    "clf__gamma": 0.01
+  },
+  "best_cv_score_full_data": 0.7857638888888889,
+  "n_grid_combinations": 9,
+  "nested_mean_metrics": {
+    "accuracy": 0.7286764705882354,
+    "precision": 0.7317460317460318,
+    "recall": 0.725,
+    "f1": 0.7178481649069883,
+    "f2": 0.7200530737116104,
+    "specificity": 0.7277777777777777,
+    "roc_auc": 0.782986111111111
+  },
+  "nested_std_metrics": {
+    "accuracy": 0.047731859903286704,
+    "precision": 0.049649819338469486,
+    "recall": 0.1457737973711325,
+    "f1": 0.074861992806889,
+    "f2": 0.11771893900340398,
+    "specificity": 0.09805201441512659,
+    "roc_auc": 0.0598492673253626
+  },
+  "oof_default_metrics": {
+    "accuracy": 0.7283950617283951,
+    "precision": 0.725,
+    "recall": 0.725,
+    "f1": 0.725,
+    "f2": 0.725,
+    "specificity": 0.7317073170731707,
+    "tn": 30,
+    "fp": 11,
+    "fn": 11,
+    "tp": 29,
+    "roc_auc": 0.7719512195121951
+  },
+  "oof_selected_metrics": {
+    "accuracy": 0.6419753086419753,
+    "precision": 0.582089552238806,
+    "recall": 0.975,
+    "f1": 0.7289719626168224,
+    "f2": 0.8590308370044053,
+    "specificity": 0.3170731707317073,
+    "tn": 13,
+    "fp": 28,
+    "fn": 1,
+    "tp": 39,
+    "roc_auc": 0.7719512195121951
+  },
+  "outer_best_params": [
+    {
+      "clf__C": 1.0,
+      "clf__gamma": 0.01
+    },
+    {
+      "clf__C": 1.0,
+      "clf__gamma": 0.01
+    },
+    {
+      "clf__C": 1.0,
+      "clf__gamma": 0.01
+    },
+    {
+      "clf__C": 1.0,
+      "clf__gamma": 0.01
+    },
+    {
+      "clf__C": 1.0,
+      "clf__gamma": 0.01
+    }
+  ],
+  "outer_best_scores": [
+    0.7968253968253969,
+    0.7428571428571429,
+    0.7809523809523811,
+    0.8095238095238095,
+    0.7142857142857143
+  ],
+  "is_default": false
+}

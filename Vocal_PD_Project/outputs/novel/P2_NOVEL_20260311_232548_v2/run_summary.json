@@ -1,0 +1,131 @@
+{
+  "run_id": "P2_NOVEL_20260311_232548_v2",
+  "pipeline": "pipeline2_novel",
+  "created": "2026-03-11T23:25:48.571111",
+  "completed": "2026-03-12T00:17:25.765079",
+  "duration_seconds": 3097.2,
+  "duration_human": "51m 37s",
+  "best_model": "inceptionv3_transfer",
+  "frontend_mode": "show_all_models",
+  "inference_mode": "run_all_models",
+  "models_trained": 3,
+  "model_names": [
+    "cnn_baseline",
+    "cnn_bilstm",
+    "inceptionv3_transfer"
+  ],
+  "dataset": {
+    "total_samples": 81,
+    "pd_total": 40,
+    "control_total": 41,
+    "k_folds": 5
+  },
+  "run_config": {
+    "seed": 42,
+    "data_root": "data",
+    "sr": 8000,
+    "duration_sec": 1.5,
+    "n_mels": 128,
+    "n_fft": 1024,
+    "hop_length": 615,
+    "noise_reduction": true,
+    "wav_aug_enabled": true,
+    "spec_aug_enabled": true,
+    "n_splits": 5,
+    "internal_val_size": 0.15,
+    "models_to_run": [
+      "cnn_baseline",
+      "cnn_bilstm",
+      "inceptionv3_transfer"
+    ],
+    "epochs": 50,
+    "batch_size": 32,
+    "learning_rate": 0.0001,
+    "dropout": 0.5,
+    "l2_weight": 0.0001,
+    "dense_units": 128,
+    "patience": 20,
+    "use_batch_norm": false,
+    "freeze_backbone": true,
+    "fine_tune_at": null,
+    "grid_search_enabled": true,
+    "grid_search_params": {
+      "learning_rate": [
+        0.0001,
+        0.0005
+      ],
+      "dropout": [
+        0.3,
+        0.5
+      ],
+      "l2_weight": [
+        0.0001,
+        0.001
+      ],
+      "batch_size": [
+        16,
+        32
+      ]
+    },
+    "grid_search_epochs": 15,
+    "grid_search_patience": 5,
+    "gradcam_per_class": 3,
+    "gradcam_alpha": 0.4,
+    "specificity_floor": 0.25,
+    "aggregation_mode": "mean",
+    "output_base": "outputs\\novel"
+  },
+  "model_summaries": {
+    "cnn_baseline": {
+      "evaluation_level": "file_level",
+      "aggregation_mode": "mean",
+      "screening_f2": 0.562721,
+      "screening_f1": 0.590052,
+      "screening_recall": 0.55,
+      "screening_specificity": 0.705556,
+      "screening_threshold": 0.500304,
+      "default_accuracy": 0.567647,
+      "default_f1": 0.539985,
+      "balanced_f1": 0.537969,
+      "roc_auc": 0.629167,
+      "epochs_ran": 35.8,
+      "best_epoch": 15.2,
+      "best_val_accuracy": 0.572873,
+      "gradcam_saved": 30
+    },
+    "cnn_bilstm": {
+      "evaluation_level": "file_level",
+      "aggregation_mode": "mean",
+      "screening_f2": 0.353268,
+      "screening_f1": 0.368389,
+      "screening_recall": 0.35,
+      "screening_specificity": 0.575,
+      "screening_threshold": 0.479853,
+      "default_accuracy": 0.530147,
+      "default_f1": 0.537778,
+      "balanced_f1": 0.288889,
+      "roc_auc": 0.504167,
+      "epochs_ran": 30.0,
+      "best_epoch": 21.0,
+      "best_val_accuracy": 0.637453,
+      "gradcam_saved": 30
+    },
+    "inceptionv3_transfer": {
+      "evaluation_level": "file_level",
+      "aggregation_mode": "mean",
+      "screening_f2": 0.683901,
+      "screening_f1": 0.612563,
+      "screening_recall": 0.75,
+      "screening_specificity": 0.363889,
+      "screening_threshold": 0.454,
+      "default_accuracy": 0.604412,
+      "default_f1": 0.623954,
+      "balanced_f1": 0.562717,
+      "roc_auc": 0.629514,
+      "epochs_ran": 31.8,
+      "best_epoch": 14.8,
+      "best_val_accuracy": 0.703016,
+      "gradcam_saved": 30
+    }
+  }
+}

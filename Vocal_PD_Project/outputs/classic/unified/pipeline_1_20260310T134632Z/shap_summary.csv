@@ -1,0 +1,5 @@
+model_name,is_default,selected_threshold,top_global_feature,top_global_mean_abs_shap
+LogReg,False,0.05,lpcv_lpc10,0.25055243440164837
+SVM_RBF,False,0.18,lpcv_lpc10,0.02097566900021416
+RandomForest,True,0.39,lpcv_lpc10,0.047565727316808366
+XGBoost,False,0.08,lpcv_lpc10,0.4142047356308242

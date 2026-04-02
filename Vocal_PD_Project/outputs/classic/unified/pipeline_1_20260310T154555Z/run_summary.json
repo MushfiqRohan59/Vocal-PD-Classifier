@@ -1,0 +1,31 @@
+{
+  "run_id": "pipeline_1_20260310T154555Z",
+  "output_root": "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T154555Z",
+  "default_model": "RandomForest",
+  "n_models": 4,
+  "n_rows": 81,
+  "n_features": 53,
+  "use_age": false,
+  "use_sex": false,
+  "use_sex_aware_pitch_bounds": false,
+  "leaderboard_path": "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T154555Z\\leaderboard.csv",
+  "shap_summary_path": "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T154555Z\\shap_summary.csv",
+  "registry_path": "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T154555Z\\registry.json",
+  "registry_validation": {
+    "missing": [],
+    "existing": [
+      "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T154555Z\\models\\LogReg.joblib",
+      "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T154555Z\\metadata\\LogReg.json",
+      "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T154555Z\\shap\\LogReg",
+      "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T154555Z\\models\\SVM_RBF.joblib",
+      "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T154555Z\\metadata\\SVM_RBF.json",
+      "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T154555Z\\shap\\SVM_RBF",
+      "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T154555Z\\models\\RandomForest.joblib",
+      "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T154555Z\\metadata\\RandomForest.json",
+      "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T154555Z\\shap\\RandomForest",
+      "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T154555Z\\models\\XGBoost.joblib",
+      "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T154555Z\\metadata\\XGBoost.json",
+      "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T154555Z\\shap\\XGBoost"
+    ]
+  }
+}

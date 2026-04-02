@@ -1,0 +1,54 @@
+# =============================================================================
+# Vocal-PD-Classifier — Docker Compose
+# Services: FastAPI | React Frontend
+# =============================================================================
+
+services:
+
+  # ── FastAPI ────────────────────────────────────────────────────────────────
+  fastapi:
+    build:
+      context: .
+      dockerfile: Dockerfile.api
+    container_name: pd_fastapi
+    restart: unless-stopped
+    environment:
+      PYTHONPATH: /app
+    ports:
+      - "8000:8000"
+    volumes:
+      # Map the source code for live reloading
+      - ./api:/app/api
+      - ./src:/app/src
+      # Map the dynamic outputs folder so the registry can be read
+      - ./outputs:/app/outputs
+    healthcheck:
+      test: ["CMD", "curl", "-f", "http://localhost:8000/health"]
+      interval: 20s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    networks:
+      - pd_net
+
+  # ── React Frontend ─────────────────────────────────────────────────────────
+  frontend:
+    build:
+      context: ./frontend
+      dockerfile: Dockerfile
+    container_name: pd_frontend
+    environment:
+      - REACT_APP_API_URL=http://localhost:8000
+    ports:
+      - "3000:80"
+    depends_on:
+      - fastapi
+    networks:
+      - pd_net
+
+# =============================================================================
+# Network
+# =============================================================================
+networks:
+  pd_net:
+    driver: bridge

@@ -1,0 +1,35 @@
+[
+  {
+    "row_id": 52,
+    "outer_fold": 2,
+    "y_true": 1,
+    "y_score": 0.9561678767204285,
+    "y_pred_default": 1,
+    "y_pred_selected": 1,
+    "y_pred": 1,
+    "case_type": "correct_pd",
+    "margin_to_threshold": 0.7861678767204284
+  },
+  {
+    "row_id": 38,
+    "outer_fold": 2,
+    "y_true": 0,
+    "y_score": 0.025413552299141884,
+    "y_pred_default": 0,
+    "y_pred_selected": 0,
+    "y_pred": 0,
+    "case_type": "correct_control",
+    "margin_to_threshold": 0.14458644770085813
+  },
+  {
+    "row_id": 80,
+    "outer_fold": 2,
+    "y_true": 1,
+    "y_score": 0.12256758660078049,
+    "y_pred_default": 0,
+    "y_pred_selected": 0,
+    "y_pred": 0,
+    "case_type": "missed_pd",
+    "margin_to_threshold": 0.047432413399219525
+  }
+]

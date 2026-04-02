@@ -1,0 +1,100 @@
+{
+  "row_id": 17,
+  "case_type": "correct_control",
+  "y_true": 0,
+  "y_pred": 0,
+  "y_score": 0.07261339718619877,
+  "expected_value": 0.45861112473141213,
+  "top_features": [
+    {
+      "feature": "MFCC10",
+      "feature_value": 0.785275367446189,
+      "shap_value": -0.052071639634380024,
+      "abs_shap": 0.052071639634380024
+    },
+    {
+      "feature": "rpde",
+      "feature_value": 0.969370224065323,
+      "shap_value": -0.04341263301724676,
+      "abs_shap": 0.04341263301724676
+    },
+    {
+      "feature": "MFCC4",
+      "feature_value": -2.23739098944436,
+      "shap_value": -0.03708439940974995,
+      "abs_shap": 0.03708439940974995
+    },
+    {
+      "feature": "MFCC3",
+      "feature_value": 0.0412596451307973,
+      "shap_value": 0.02981813733166741,
+      "abs_shap": 0.02981813733166741
+    },
+    {
+      "feature": "hnr",
+      "feature_value": 12.578222414473444,
+      "shap_value": 0.021699619901556083,
+      "abs_shap": 0.021699619901556083
+    },
+    {
+      "feature": "ppe",
+      "feature_value": 0.6538482866953306,
+      "shap_value": -0.015091021881125254,
+      "abs_shap": 0.015091021881125254
+    },
+    {
+      "feature": "lpcv_lpc1",
+      "feature_value": 0.036883793488716,
+      "shap_value": -0.01315217334496277,
+      "abs_shap": 0.01315217334496277
+    },
+    {
+      "feature": "lpcv_lpc10",
+      "feature_value": 0.0065472650908864,
+      "shap_value": -0.008100234928256123,
+      "abs_shap": 0.008100234928256123
+    },
+    {
+      "feature": "lpcv_lpc9",
+      "feature_value": 0.0317287036382429,
+      "shap_value": -0.008078042297690961,
+      "abs_shap": 0.008078042297690961
+    },
+    {
+      "feature": "fhi_hz",
+      "feature_value": 104.824950523008,
+      "shap_value": 0.004503289853607323,
+      "abs_shap": 0.004503289853607323
+    },
+    {
+      "feature": "MFCC8",
+      "feature_value": 0.06721516900764,
+      "shap_value": 0.0,
+      "abs_shap": 0.0
+    },
+    {
+      "feature": "MFCC7",
+      "feature_value": 0.112477463165178,
+      "shap_value": 0.0,
+      "abs_shap": 0.0
+    },
+    {
+      "feature": "MFCC1",
+      "feature_value": -4.22066867759601,
+      "shap_value": 0.0,
+      "abs_shap": 0.0
+    },
+    {
+      "feature": "MFCC2",
+      "feature_value": 1.67143569116265,
+      "shap_value": 0.0,
+      "abs_shap": 0.0
+    },
+    {
+      "feature": "MFCC6",
+      "feature_value": 0.157633889641663,
+      "shap_value": 0.0,
+      "abs_shap": 0.0
+    }
+  ]
+}

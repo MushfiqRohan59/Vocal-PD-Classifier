@@ -1,0 +1,145 @@
+{
+  "model_name": "cnn_bilstm",
+  "evaluation_level": "file_level",
+  "aggregation": "mean",
+  "n_validation_chunks": 37,
+  "n_test_chunks": 84,
+  "n_validation_items": 10,
+  "n_test_items": 16,
+  "n_validation_files": 10,
+  "n_test_files": 16,
+  "gradcam_level": "chunk_level",
+  "thresholds": {
+    "default_threshold": 0.5,
+    "screening_threshold": 0.48,
+    "balanced_threshold": 0.5,
+    "selected_threshold": 0.48
+  },
+  "validation": {
+    "default": {
+      "threshold": 0.5,
+      "reason": "Standard 0.50 decision boundary",
+      "metrics": {
+        "threshold": 0.5,
+        "accuracy": 0.7,
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6666666666666666,
+        "f2": 0.625,
+        "specificity": 0.8,
+        "balanced_accuracy": 0.7,
+        "roc_auc": 0.6,
+        "tn": 4,
+        "fp": 1,
+        "fn": 2,
+        "tp": 3,
+        "n_items": 10
+      }
+    },
+    "screening": {
+      "threshold": 0.48,
+      "reason": "Highest F2 among thresholds with specificity >= 0.25",
+      "metrics": {
+        "threshold": 0.48,
+        "accuracy": 0.7,
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6666666666666666,
+        "f2": 0.625,
+        "specificity": 0.8,
+        "balanced_accuracy": 0.7,
+        "roc_auc": 0.6,
+        "tn": 4,
+        "fp": 1,
+        "fn": 2,
+        "tp": 3,
+        "n_items": 10,
+        "meets_specificity_floor": true
+      }
+    },
+    "balanced": {
+      "threshold": 0.5,
+      "reason": "Highest balanced accuracy, then highest F1, then closest to 0.50",
+      "metrics": {
+        "threshold": 0.5,
+        "accuracy": 0.7,
+        "precision": 0.75,
+        "recall": 0.6,
+        "f1": 0.6666666666666666,
+        "f2": 0.625,
+        "specificity": 0.8,
+        "balanced_accuracy": 0.7,
+        "roc_auc": 0.6,
+        "tn": 4.0,
+        "fp": 1.0,
+        "fn": 2.0,
+        "tp": 3.0,
+        "n_items": 10.0,
+        "distance_to_mid": 0.0
+      }
+    }
+  },
+  "test": {
+    "default": {
+      "threshold": 0.5,
+      "metrics": {
+        "threshold": 0.5,
+        "accuracy": 0.375,
+        "precision": 0.25,
+        "recall": 0.125,
+        "f1": 0.16666666666666666,
+        "f2": 0.1388888888888889,
+        "specificity": 0.625,
+        "balanced_accuracy": 0.375,
+        "roc_auc": 0.421875,
+        "tn": 5,
+        "fp": 3,
+        "fn": 7,
+        "tp": 1,
+        "n_items": 16
+      },
+      "reason": "Standard 0.50 decision boundary"
+    },
+    "screening": {
+      "threshold": 0.48,
+      "metrics": {
+        "threshold": 0.48,
+        "accuracy": 0.375,
+        "precision": 0.3333333333333333,
+        "recall": 0.25,
+        "f1": 0.2857142857142857,
+        "f2": 0.2631578947368421,
+        "specificity": 0.5,
+        "balanced_accuracy": 0.375,
+        "roc_auc": 0.421875,
+        "tn": 4,
+        "fp": 4,
+        "fn": 6,
+        "tp": 2,
+        "n_items": 16
+      },
+      "reason": "Highest F2 among thresholds with specificity >= 0.25"
+    },
+    "balanced": {
+      "threshold": 0.5,
+      "metrics": {
+        "threshold": 0.5,
+        "accuracy": 0.375,
+        "precision": 0.25,
+        "recall": 0.125,
+        "f1": 0.16666666666666666,
+        "f2": 0.1388888888888889,
+        "specificity": 0.625,
+        "balanced_accuracy": 0.375,
+        "roc_auc": 0.421875,
+        "tn": 5,
+        "fp": 3,
+        "fn": 7,
+        "tp": 1,
+        "n_items": 16
+      },
+      "reason": "Highest balanced accuracy, then highest F1, then closest to 0.50"
+    }
+  },
+  "gradcam_saved": 6
+}

@@ -1,0 +1,100 @@
+{
+  "row_id": 10,
+  "case_type": "correct_control",
+  "y_true": 0,
+  "y_pred": 0,
+  "y_score": 0.007183271925896406,
+  "expected_value": -0.004023334011435509,
+  "top_features": [
+    {
+      "feature": "lpcv_lpc10",
+      "feature_value": 0.0039031862198576,
+      "shap_value": -0.8053199648857117,
+      "abs_shap": 0.8053199648857117
+    },
+    {
+      "feature": "spread1",
+      "feature_value": 0.0065396540032476,
+      "shap_value": -0.6385770440101624,
+      "abs_shap": 0.6385770440101624
+    },
+    {
+      "feature": "lpcv_lpc3",
+      "feature_value": 0.440437189724243,
+      "shap_value": -0.6092513203620911,
+      "abs_shap": 0.6092513203620911
+    },
+    {
+      "feature": "MFCC2",
+      "feature_value": 1.12165422444246,
+      "shap_value": 0.19753818213939667,
+      "abs_shap": 0.19753818213939667
+    },
+    {
+      "feature": "MFCC3",
+      "feature_value": -1.51817630520627,
+      "shap_value": -0.19536790251731873,
+      "abs_shap": 0.19536790251731873
+    },
+    {
+      "feature": "spread2",
+      "feature_value": 0.0089544106513894,
+      "shap_value": -0.1680631786584854,
+      "abs_shap": 0.1680631786584854
+    },
+    {
+      "feature": "lpcv_lpc1",
+      "feature_value": 0.0766709570819368,
+      "shap_value": 0.12689456343650818,
+      "abs_shap": 0.12689456343650818
+    },
+    {
+      "feature": "rpde",
+      "feature_value": 0.944688772663196,
+      "shap_value": -0.12068825960159302,
+      "abs_shap": 0.12068825960159302
+    },
+    {
+      "feature": "MFCC8",
+      "feature_value": 0.486726857306655,
+      "shap_value": -0.12067770957946777,
+      "abs_shap": 0.12067770957946777
+    },
+    {
+      "feature": "mdvp_rap",
+      "feature_value": 0.0026304623616612,
+      "shap_value": -0.11832760274410248,
+      "abs_shap": 0.11832760274410248
+    },
+    {
+      "feature": "d2",
+      "feature_value": 0.9380772259458108,
+      "shap_value": -0.09451057761907578,
+      "abs_shap": 0.09451057761907578
+    },
+    {
+      "feature": "voiced_ratio",
+      "feature_value": 0.4715312978898974,
+      "shap_value": -0.09443800896406174,
+      "abs_shap": 0.09443800896406174
+    },
+    {
+      "feature": "zcr_mean",
+      "feature_value": 0.2989908854166667,
+      "shap_value": -0.09132930636405945,
+      "abs_shap": 0.09132930636405945
+    },
+    {
+      "feature": "MFCC1",
+      "feature_value": -2.3409237103084,
+      "shap_value": -0.07109391689300537,
+      "abs_shap": 0.07109391689300537
+    },
+    {
+      "feature": "lpcv_lpc8",
+      "feature_value": 0.0386303212514783,
+      "shap_value": -0.06720289587974548,
+      "abs_shap": 0.06720289587974548
+    }
+  ]
+}

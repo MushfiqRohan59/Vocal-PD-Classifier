@@ -1,0 +1,10 @@
+{
+  "model_name": "SVM_RBF",
+  "n_background_rows": 20,
+  "n_local_cases": 3,
+  "n_global_rows": 81,
+  "score_type": "predict_proba",
+  "selected_threshold": 0.2764776232428079,
+  "top_global_feature": "lpcv_lpc10",
+  "top_global_mean_abs_shap": 0.0012021686617958425
+}

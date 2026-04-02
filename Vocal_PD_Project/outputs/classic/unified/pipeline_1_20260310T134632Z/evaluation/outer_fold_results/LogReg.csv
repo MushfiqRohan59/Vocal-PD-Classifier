@@ -1,0 +1,6 @@
+accuracy,precision,recall,f1,f2,specificity,tn,fp,fn,tp,roc_auc,outer_fold,n_train,n_valid,best_refit_score,score_type,best_params_json
+0.7058823529411765,0.8,0.5,0.6153846153846154,0.5405405405405406,0.8888888888888888,8,1,4,4,0.8055555555555555,1,64,17,0.6666666666666666,predict_proba,"{""clf__C"": 10.0, ""clf__l1_ratio"": 0.0, ""clf__max_iter"": 3000, ""clf__solver"": ""lbfgs""}"
+0.6875,0.6666666666666666,0.75,0.7058823529411765,0.7317073170731707,0.625,5,3,2,6,0.734375,2,65,16,0.6,predict_proba,"{""clf__C"": 0.1, ""clf__l1_ratio"": 1.0, ""clf__max_iter"": 3000, ""clf__solver"": ""liblinear""}"
+0.5,0.5,0.375,0.42857142857142855,0.39473684210526316,0.625,5,3,5,3,0.421875,3,65,16,0.7904761904761906,predict_proba,"{""clf__C"": 0.1, ""clf__l1_ratio"": 1.0, ""clf__max_iter"": 3000, ""clf__solver"": ""liblinear""}"
+0.5,0.5,0.5,0.5,0.5,0.5,4,4,4,4,0.65625,4,65,16,0.7285714285714286,predict_proba,"{""clf__C"": 1.0, ""clf__l1_ratio"": 1.0, ""clf__max_iter"": 3000, ""clf__solver"": ""liblinear""}"
+0.3125,0.3333333333333333,0.375,0.35294117647058826,0.36585365853658536,0.25,2,6,5,3,0.25,5,65,16,0.8,predict_proba,"{""clf__C"": 10.0, ""clf__l1_ratio"": 1.0, ""clf__max_iter"": 3000, ""clf__solver"": ""liblinear""}"

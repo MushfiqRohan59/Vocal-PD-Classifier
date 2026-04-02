@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vocal-pd"
+version = "0.1.0"
+description = "Dual-pipeline voice-based Parkinson's Disease classification project"
+readme = "README.md"
+requires-python = ">=3.10"
+authors = [
+  { name = "Ahnaf Irteza Chowdhury" }
+]
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["vocal_pd*"]

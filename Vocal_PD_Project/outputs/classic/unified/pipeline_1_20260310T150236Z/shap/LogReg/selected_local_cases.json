@@ -1,0 +1,35 @@
+[
+  {
+    "row_id": 76,
+    "outer_fold": 4,
+    "y_true": 1,
+    "y_score": 0.998498018570178,
+    "y_pred_default": 1,
+    "y_pred_selected": 1,
+    "y_pred": 1,
+    "case_type": "correct_pd",
+    "margin_to_threshold": 0.808498018570178
+  },
+  {
+    "row_id": 17,
+    "outer_fold": 5,
+    "y_true": 0,
+    "y_score": 1.403344991058208e-07,
+    "y_pred_default": 0,
+    "y_pred_selected": 0,
+    "y_pred": 0,
+    "case_type": "correct_control",
+    "margin_to_threshold": 0.1899998596655009
+  },
+  {
+    "row_id": 79,
+    "outer_fold": 5,
+    "y_true": 1,
+    "y_score": 4.951903141573271e-08,
+    "y_pred_default": 0,
+    "y_pred_selected": 0,
+    "y_pred": 0,
+    "case_type": "missed_pd",
+    "margin_to_threshold": 0.1899999504809686
+  }
+]

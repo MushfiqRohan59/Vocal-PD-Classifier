@@ -1,0 +1,100 @@
+{
+  "row_id": 52,
+  "case_type": "correct_pd",
+  "y_true": 1,
+  "y_pred": 1,
+  "y_score": 0.7649065444359562,
+  "expected_value": 0.4930864197530861,
+  "top_features": [
+    {
+      "feature": "lpcv_lpc10",
+      "feature_value": 0.0150780144250069,
+      "shap_value": 0.09591365196516013,
+      "abs_shap": 0.09591365196516013
+    },
+    {
+      "feature": "rpde",
+      "feature_value": 0.9313496037710076,
+      "shap_value": 0.048665715634538496,
+      "abs_shap": 0.048665715634538496
+    },
+    {
+      "feature": "spread1",
+      "feature_value": 0.0189395591080046,
+      "shap_value": 0.034982210405088074,
+      "abs_shap": 0.034982210405088074
+    },
+    {
+      "feature": "spread2",
+      "feature_value": 0.0258032718663354,
+      "shap_value": 0.030739305071083627,
+      "abs_shap": 0.030739305071083627
+    },
+    {
+      "feature": "lpcv_lpc1",
+      "feature_value": 0.422320138450405,
+      "shap_value": 0.02713677448813063,
+      "abs_shap": 0.02713677448813063
+    },
+    {
+      "feature": "lpcv_lpc8",
+      "feature_value": 0.0702908510148713,
+      "shap_value": 0.023105310864200757,
+      "abs_shap": 0.023105310864200757
+    },
+    {
+      "feature": "shimmer_local",
+      "feature_value": 0.0860320573243,
+      "shap_value": 0.02042901949089582,
+      "abs_shap": 0.02042901949089582
+    },
+    {
+      "feature": "fhi_hz",
+      "feature_value": 211.79555819395645,
+      "shap_value": 0.016105087399048125,
+      "abs_shap": 0.016105087399048125
+    },
+    {
+      "feature": "lpcv_lpc2",
+      "feature_value": 0.224173344498633,
+      "shap_value": -0.015847594035374488,
+      "abs_shap": 0.015847594035374488
+    },
+    {
+      "feature": "MFCC7",
+      "feature_value": -0.393886780301767,
+      "shap_value": 0.014356285628342179,
+      "abs_shap": 0.014356285628342179
+    },
+    {
+      "feature": "lpcv_lpc3",
+      "feature_value": 0.082890077336051,
+      "shap_value": 0.013106136170717151,
+      "abs_shap": 0.013106136170717151
+    },
+    {
+      "feature": "f0_mean",
+      "feature_value": 193.89067229167773,
+      "shap_value": 0.012083362038318569,
+      "abs_shap": 0.012083362038318569
+    },
+    {
+      "feature": "flo_hz",
+      "feature_value": 185.3686898884229,
+      "shap_value": 0.011629421023907755,
+      "abs_shap": 0.011629421023907755
+    },
+    {
+      "feature": "lpcv_lpc9",
+      "feature_value": 0.0388502546109692,
+      "shap_value": 0.01115034119705131,
+      "abs_shap": 0.01115034119705131
+    },
+    {
+      "feature": "MFCC5",
+      "feature_value": 0.752243776817412,
+      "shap_value": -0.010678338364846147,
+      "abs_shap": 0.010678338364846147
+    }
+  ]
+}

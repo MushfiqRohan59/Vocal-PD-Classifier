@@ -1,0 +1,182 @@
+{
+  "seed": 42,
+  "data_root": "data",
+  "sr": 8000,
+  "duration_sec": 1.5,
+  "n_mels": 128,
+  "n_fft": 1024,
+  "hop_length": 615,
+  "noise_reduction": true,
+  "wav_aug_enabled": true,
+  "spec_aug_enabled": true,
+  "n_splits": 5,
+  "internal_val_size": 0.15,
+  "models_to_run": [
+    "cnn_baseline",
+    "cnn_bilstm",
+    "inceptionv3_transfer"
+  ],
+  "epochs": 50,
+  "batch_size": 32,
+  "learning_rate": 0.0001,
+  "dropout": 0.5,
+  "l2_weight": 0.0001,
+  "dense_units": 128,
+  "patience": 20,
+  "use_batch_norm": false,
+  "freeze_backbone": true,
+  "fine_tune_at": null,
+  "nested_search_enabled": true,
+  "search_epochs": 15,
+  "search_patience": 5,
+  "nested_search": {
+    "primary_selection_metric": "roc_auc",
+    "inner_cv": {
+      "n_splits": 3,
+      "shuffle": true,
+      "random_state": 42
+    },
+    "models": {
+      "cnn_baseline": {
+        "n_combinations": 32,
+        "grid_keys": [
+          "learning_rate",
+          "dropout",
+          "l2_weight",
+          "batch_size",
+          "dense_units",
+          "batch_norm",
+          "freeze_backbone",
+          "fine_tune_at"
+        ],
+        "grid": {
+          "learning_rate": [
+            0.0001,
+            0.0005
+          ],
+          "dropout": [
+            0.3,
+            0.5
+          ],
+          "l2_weight": [
+            0.0001,
+            0.001
+          ],
+          "batch_size": [
+            16,
+            32
+          ],
+          "dense_units": [
+            64,
+            128
+          ],
+          "batch_norm": [
+            false
+          ],
+          "freeze_backbone": [
+            true
+          ],
+          "fine_tune_at": [
+            null
+          ]
+        }
+      },
+      "cnn_bilstm": {
+        "n_combinations": 32,
+        "grid_keys": [
+          "learning_rate",
+          "dropout",
+          "l2_weight",
+          "batch_size",
+          "dense_units",
+          "batch_norm",
+          "freeze_backbone",
+          "fine_tune_at"
+        ],
+        "grid": {
+          "learning_rate": [
+            0.0001,
+            0.0005
+          ],
+          "dropout": [
+            0.3,
+            0.5
+          ],
+          "l2_weight": [
+            0.0001,
+            0.001
+          ],
+          "batch_size": [
+            16,
+            32
+          ],
+          "dense_units": [
+            64,
+            128
+          ],
+          "batch_norm": [
+            false
+          ],
+          "freeze_backbone": [
+            true
+          ],
+          "fine_tune_at": [
+            null
+          ]
+        }
+      },
+      "inceptionv3_transfer": {
+        "n_combinations": 64,
+        "grid_keys": [
+          "learning_rate",
+          "dropout",
+          "l2_weight",
+          "batch_size",
+          "dense_units",
+          "batch_norm",
+          "freeze_backbone",
+          "fine_tune_at"
+        ],
+        "grid": {
+          "learning_rate": [
+            0.0001,
+            0.0005
+          ],
+          "dropout": [
+            0.3,
+            0.5
+          ],
+          "l2_weight": [
+            0.0001,
+            0.001
+          ],
+          "batch_size": [
+            16,
+            32
+          ],
+          "dense_units": [
+            128,
+            256
+          ],
+          "batch_norm": [
+            false
+          ],
+          "freeze_backbone": [
+            true,
+            false
+          ],
+          "fine_tune_at": [
+            null
+          ]
+        }
+      }
+    },
+    "total_combinations_across_models": 128
+  },
+  "gradcam_per_class": 3,
+  "gradcam_alpha": 0.4,
+  "gradcam_target_layer": "gradcam_target",
+  "specificity_floor": 0.25,
+  "aggregation_mode": "mean",
+  "output_base": "outputs\\novel"
+}

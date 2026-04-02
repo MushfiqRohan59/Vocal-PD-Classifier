@@ -1,0 +1,144 @@
+{
+  "primary_selection_metric": "roc_auc",
+  "inner_cv": {
+    "n_splits": 3,
+    "shuffle": true,
+    "random_state": 42
+  },
+  "models": {
+    "cnn_baseline": {
+      "n_combinations": 32,
+      "grid_keys": [
+        "learning_rate",
+        "dropout",
+        "l2_weight",
+        "batch_size",
+        "dense_units",
+        "batch_norm",
+        "freeze_backbone",
+        "fine_tune_at"
+      ],
+      "grid": {
+        "learning_rate": [
+          0.0001,
+          0.0005
+        ],
+        "dropout": [
+          0.3,
+          0.5
+        ],
+        "l2_weight": [
+          0.0001,
+          0.001
+        ],
+        "batch_size": [
+          16,
+          32
+        ],
+        "dense_units": [
+          64,
+          128
+        ],
+        "batch_norm": [
+          false
+        ],
+        "freeze_backbone": [
+          true
+        ],
+        "fine_tune_at": [
+          null
+        ]
+      }
+    },
+    "cnn_bilstm": {
+      "n_combinations": 32,
+      "grid_keys": [
+        "learning_rate",
+        "dropout",
+        "l2_weight",
+        "batch_size",
+        "dense_units",
+        "batch_norm",
+        "freeze_backbone",
+        "fine_tune_at"
+      ],
+      "grid": {
+        "learning_rate": [
+          0.0001,
+          0.0005
+        ],
+        "dropout": [
+          0.3,
+          0.5
+        ],
+        "l2_weight": [
+          0.0001,
+          0.001
+        ],
+        "batch_size": [
+          16,
+          32
+        ],
+        "dense_units": [
+          64,
+          128
+        ],
+        "batch_norm": [
+          false
+        ],
+        "freeze_backbone": [
+          true
+        ],
+        "fine_tune_at": [
+          null
+        ]
+      }
+    },
+    "inceptionv3_transfer": {
+      "n_combinations": 64,
+      "grid_keys": [
+        "learning_rate",
+        "dropout",
+        "l2_weight",
+        "batch_size",
+        "dense_units",
+        "batch_norm",
+        "freeze_backbone",
+        "fine_tune_at"
+      ],
+      "grid": {
+        "learning_rate": [
+          0.0001,
+          0.0005
+        ],
+        "dropout": [
+          0.3,
+          0.5
+        ],
+        "l2_weight": [
+          0.0001,
+          0.001
+        ],
+        "batch_size": [
+          16,
+          32
+        ],
+        "dense_units": [
+          128,
+          256
+        ],
+        "batch_norm": [
+          false
+        ],
+        "freeze_backbone": [
+          true,
+          false
+        ],
+        "fine_tune_at": [
+          null
+        ]
+      }
+    }
+  },
+  "total_combinations_across_models": 128
+}

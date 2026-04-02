@@ -1,0 +1,133 @@
+{
+  "model_name": "SVM_RBF",
+  "artifact_path": "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T144521Z\\models\\SVM_RBF.joblib",
+  "shap_dir": "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T144521Z\\shap\\SVM_RBF",
+  "feature_columns": [
+    "MFCC1",
+    "MFCC2",
+    "MFCC3",
+    "MFCC4",
+    "MFCC5",
+    "MFCC6",
+    "MFCC7",
+    "MFCC8",
+    "MFCC9",
+    "MFCC10",
+    "lpcv_lpc1",
+    "lpcv_lpc2",
+    "lpcv_lpc3",
+    "lpcv_lpc4",
+    "lpcv_lpc5",
+    "lpcv_lpc6",
+    "lpcv_lpc7",
+    "lpcv_lpc8",
+    "lpcv_lpc9",
+    "lpcv_lpc10",
+    "jitter_local",
+    "shimmer_local",
+    "hnr",
+    "f0_mean",
+    "rms_mean",
+    "zcr_mean",
+    "flo_hz",
+    "fhi_hz",
+    "jitter_abs",
+    "mdvp_rap",
+    "mdvp_rpq",
+    "dfa",
+    "ppe",
+    "spread1",
+    "spread2",
+    "rpde",
+    "d2",
+    "mdvp_apq",
+    "voiced_duration_sec",
+    "voiced_ratio"
+  ],
+  "use_age": false,
+  "use_sex": false,
+  "score_type": "predict_proba",
+  "selected_threshold": 0.08,
+  "threshold_metric": "f2",
+  "grid_refit_metric": "roc_auc",
+  "best_params": {
+    "clf__C": 1.0,
+    "clf__gamma": 0.01
+  },
+  "best_cv_score_full_data": 0.7222222222222222,
+  "n_grid_combinations": 9,
+  "nested_mean_metrics": {
+    "accuracy": 0.6036764705882354,
+    "precision": 0.6746031746031746,
+    "recall": 0.55,
+    "f1": 0.5809863339275104,
+    "f2": 0.5587331367819173,
+    "specificity": 0.65,
+    "roc_auc": 0.6756944444444445
+  },
+  "nested_std_metrics": {
+    "accuracy": 0.1371949273730112,
+    "precision": 0.21601302649147935,
+    "recall": 0.1274754878398196,
+    "f1": 0.11343259412946526,
+    "f2": 0.11808702085213922,
+    "specificity": 0.25495097567963926,
+    "roc_auc": 0.13288408110961103
+  },
+  "oof_default_metrics": {
+    "accuracy": 0.6049382716049383,
+    "precision": 0.6111111111111112,
+    "recall": 0.55,
+    "f1": 0.5789473684210527,
+    "f2": 0.5612244897959183,
+    "specificity": 0.6585365853658537,
+    "tn": 27,
+    "fp": 14,
+    "fn": 18,
+    "tp": 22,
+    "roc_auc": 0.6658536585365854
+  },
+  "oof_selected_metrics": {
+    "accuracy": 0.5061728395061729,
+    "precision": 0.5,
+    "recall": 1.0,
+    "f1": 0.6666666666666666,
+    "f2": 0.8333333333333334,
+    "specificity": 0.024390243902439025,
+    "tn": 1,
+    "fp": 40,
+    "fn": 0,
+    "tp": 40,
+    "roc_auc": 0.6658536585365854
+  },
+  "outer_best_params": [
+    {
+      "clf__C": 10.0,
+      "clf__gamma": 0.01
+    },
+    {
+      "clf__C": 10.0,
+      "clf__gamma": 0.01
+    },
+    {
+      "clf__C": 10.0,
+      "clf__gamma": 0.01
+    },
+    {
+      "clf__C": 10.0,
+      "clf__gamma": 0.01
+    },
+    {
+      "clf__C": 10.0,
+      "clf__gamma": 0.01
+    }
+  ],
+  "outer_best_scores": [
+    0.7682539682539684,
+    0.6190476190476191,
+    0.6714285714285714,
+    0.7000000000000001,
+    0.7761904761904763
+  ],
+  "is_default": false
+}

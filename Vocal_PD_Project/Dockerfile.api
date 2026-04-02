@@ -1,0 +1,40 @@
+FROM python:3.11-slim
+
+WORKDIR /app
+
+# System dependencies:
+#   libsndfile1 → required by soundfile / librosa for reading WAV files
+#   ffmpeg      → optional audio decoder used by librosa
+#   gcc, g++    → compile C extensions (numpy, parselmouth, etc.)
+#   libgl1      → REQUIRED by opencv-python for Grad-CAM generation
+#   curl        → healthcheck
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    curl \
+    gcc \
+    g++ \
+    libsndfile1 \
+    ffmpeg \
+    pkg-config \
+    libgl1 \
+    && rm -rf /var/lib/apt/lists/*
+
+# Copy packaging files first for Docker layer caching
+COPY pyproject.toml requirements.txt ./
+
+# Install pip dependencies
+RUN pip install --no-cache-dir --upgrade pip setuptools wheel && \
+    pip install --no-cache-dir -r requirements.txt
+
+# Copy application code
+COPY src/ ./src/
+COPY api/ ./api/
+
+# Install the local package in editable mode so absolute imports work perfectly
+RUN pip install -e .
+
+EXPOSE 8000
+
+HEALTHCHECK --interval=20s --timeout=5s --retries=5 \
+  CMD curl -f http://localhost:8000/health || exit 1
+
+CMD ["uvicorn", "api.main:app", "--host", "0.0.0.0", "--port", "8000", "--reload"]

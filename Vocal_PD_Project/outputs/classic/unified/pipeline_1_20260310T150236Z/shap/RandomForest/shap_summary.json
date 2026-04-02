@@ -1,0 +1,10 @@
+{
+  "model_name": "RandomForest",
+  "n_background_rows": 20,
+  "n_local_cases": 3,
+  "n_global_rows": 81,
+  "score_type": "predict_proba",
+  "selected_threshold": 0.38,
+  "top_global_feature": "flo_hz",
+  "top_global_mean_abs_shap": 0.03705240485689043
+}

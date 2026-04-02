@@ -1,0 +1,145 @@
+{
+  "model_name": "inceptionv3_transfer",
+  "evaluation_level": "file_level",
+  "aggregation": "mean",
+  "n_validation_chunks": 44,
+  "n_test_chunks": 94,
+  "n_validation_items": 10,
+  "n_test_items": 17,
+  "n_validation_files": 10,
+  "n_test_files": 17,
+  "gradcam_level": "chunk_level",
+  "thresholds": {
+    "default_threshold": 0.5,
+    "screening_threshold": 0.7000000000000001,
+    "balanced_threshold": 0.7000000000000001,
+    "selected_threshold": 0.7000000000000001
+  },
+  "validation": {
+    "default": {
+      "threshold": 0.5,
+      "reason": "Standard 0.50 decision boundary",
+      "metrics": {
+        "threshold": 0.5,
+        "accuracy": 0.5,
+        "precision": 0.5,
+        "recall": 1.0,
+        "f1": 0.6666666666666666,
+        "f2": 0.8333333333333334,
+        "specificity": 0.0,
+        "balanced_accuracy": 0.5,
+        "roc_auc": 0.8400000000000001,
+        "tn": 0,
+        "fp": 5,
+        "fn": 0,
+        "tp": 5,
+        "n_items": 10
+      }
+    },
+    "screening": {
+      "threshold": 0.7000000000000001,
+      "reason": "Highest F2 among thresholds with specificity >= 0.25",
+      "metrics": {
+        "threshold": 0.7000000000000001,
+        "accuracy": 0.9,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "f2": 0.9615384615384616,
+        "specificity": 0.8,
+        "balanced_accuracy": 0.9,
+        "roc_auc": 0.8400000000000001,
+        "tn": 4,
+        "fp": 1,
+        "fn": 0,
+        "tp": 5,
+        "n_items": 10,
+        "meets_specificity_floor": true
+      }
+    },
+    "balanced": {
+      "threshold": 0.7000000000000001,
+      "reason": "Highest balanced accuracy, then highest F1, then closest to 0.50",
+      "metrics": {
+        "threshold": 0.7000000000000001,
+        "accuracy": 0.9,
+        "precision": 0.8333333333333334,
+        "recall": 1.0,
+        "f1": 0.9090909090909091,
+        "f2": 0.9615384615384616,
+        "specificity": 0.8,
+        "balanced_accuracy": 0.9,
+        "roc_auc": 0.8400000000000001,
+        "tn": 4.0,
+        "fp": 1.0,
+        "fn": 0.0,
+        "tp": 5.0,
+        "n_items": 10.0,
+        "distance_to_mid": 0.20000000000000007
+      }
+    }
+  },
+  "test": {
+    "default": {
+      "threshold": 0.5,
+      "metrics": {
+        "threshold": 0.5,
+        "accuracy": 0.47058823529411764,
+        "precision": 0.47058823529411764,
+        "recall": 1.0,
+        "f1": 0.64,
+        "f2": 0.8163265306122449,
+        "specificity": 0.0,
+        "balanced_accuracy": 0.5,
+        "roc_auc": 0.6111111111111112,
+        "tn": 0,
+        "fp": 9,
+        "fn": 0,
+        "tp": 8,
+        "n_items": 17
+      },
+      "reason": "Standard 0.50 decision boundary"
+    },
+    "screening": {
+      "threshold": 0.7000000000000001,
+      "metrics": {
+        "threshold": 0.7000000000000001,
+        "accuracy": 0.5882352941176471,
+        "precision": 0.5454545454545454,
+        "recall": 0.75,
+        "f1": 0.631578947368421,
+        "f2": 0.6976744186046512,
+        "specificity": 0.4444444444444444,
+        "balanced_accuracy": 0.5972222222222222,
+        "roc_auc": 0.6111111111111112,
+        "tn": 4,
+        "fp": 5,
+        "fn": 2,
+        "tp": 6,
+        "n_items": 17
+      },
+      "reason": "Highest F2 among thresholds with specificity >= 0.25"
+    },
+    "balanced": {
+      "threshold": 0.7000000000000001,
+      "metrics": {
+        "threshold": 0.7000000000000001,
+        "accuracy": 0.5882352941176471,
+        "precision": 0.5454545454545454,
+        "recall": 0.75,
+        "f1": 0.631578947368421,
+        "f2": 0.6976744186046512,
+        "specificity": 0.4444444444444444,
+        "balanced_accuracy": 0.5972222222222222,
+        "roc_auc": 0.6111111111111112,
+        "tn": 4,
+        "fp": 5,
+        "fn": 2,
+        "tp": 6,
+        "n_items": 17
+      },
+      "reason": "Highest balanced accuracy, then highest F1, then closest to 0.50"
+    }
+  },
+  "gradcam_saved": 6
+}

@@ -1,0 +1,17 @@
+numpy
+pandas
+tensorflow
+scikit-learn
+xgboost
+librosa
+soundfile
+praat-parselmouth
+opencv-python
+Pillow
+shap
+matplotlib
+openpyxl
+fastapi
+uvicorn[standard]
+python-multipart
+mlflow

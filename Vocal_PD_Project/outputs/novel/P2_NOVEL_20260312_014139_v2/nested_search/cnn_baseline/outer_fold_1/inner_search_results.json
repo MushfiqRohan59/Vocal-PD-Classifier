@@ -1,0 +1,690 @@
+{
+  "model_name": "cnn_baseline",
+  "ranking_metric": "roc_auc",
+  "best_params": {
+    "learning_rate": 0.0005,
+    "dropout": 0.3,
+    "l2_weight": 0.0001,
+    "batch_size": 16,
+    "dense_units": 128,
+    "batch_norm": false,
+    "freeze_backbone": true,
+    "fine_tune_at": null
+  },
+  "best_score": 0.576132,
+  "trials": [
+    {
+      "params": {
+        "learning_rate": 0.0005,
+        "dropout": 0.3,
+        "l2_weight": 0.0001,
+        "batch_size": 16,
+        "dense_units": 128,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.4320987654320988,
+        0.7777777777777778,
+        0.5185185185185186
+      ],
+      "mean_score": 0.576132,
+      "std_score": 0.146885,
+      "mean_best_val_accuracy": 0.5905,
+      "mean_epochs_ran": 15.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0005,
+        "dropout": 0.3,
+        "l2_weight": 0.0001,
+        "batch_size": 16,
+        "dense_units": 64,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.38271604938271603,
+        0.7530864197530864,
+        0.5555555555555556
+      ],
+      "mean_score": 0.563786,
+      "std_score": 0.151315,
+      "mean_best_val_accuracy": 0.597826,
+      "mean_epochs_ran": 14.666667
+    },
+    {
+      "params": {
+        "learning_rate": 0.0005,
+        "dropout": 0.5,
+        "l2_weight": 0.001,
+        "batch_size": 16,
+        "dense_units": 64,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.32098765432098764,
+        0.7407407407407407,
+        0.5308641975308641
+      ],
+      "mean_score": 0.530864,
+      "std_score": 0.171363,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 15.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0005,
+        "dropout": 0.5,
+        "l2_weight": 0.001,
+        "batch_size": 32,
+        "dense_units": 64,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2345679012345679,
+        0.7654320987654322,
+        0.5802469135802469
+      ],
+      "mean_score": 0.526749,
+      "std_score": 0.220001,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 15.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0005,
+        "dropout": 0.3,
+        "l2_weight": 0.001,
+        "batch_size": 16,
+        "dense_units": 64,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2962962962962963,
+        0.7160493827160495,
+        0.5555555555555556
+      ],
+      "mean_score": 0.522634,
+      "std_score": 0.172937,
+      "mean_best_val_accuracy": 0.594163,
+      "mean_epochs_ran": 15.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0005,
+        "dropout": 0.5,
+        "l2_weight": 0.0001,
+        "batch_size": 16,
+        "dense_units": 64,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2592592592592593,
+        0.7654320987654322,
+        0.5308641975308642
+      ],
+      "mean_score": 0.518519,
+      "std_score": 0.206829,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 14.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0005,
+        "dropout": 0.5,
+        "l2_weight": 0.0001,
+        "batch_size": 16,
+        "dense_units": 128,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.24691358024691362,
+        0.7777777777777778,
+        0.5308641975308642
+      ],
+      "mean_score": 0.518519,
+      "std_score": 0.2169,
+      "mean_best_val_accuracy": 0.597826,
+      "mean_epochs_ran": 15.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0005,
+        "dropout": 0.3,
+        "l2_weight": 0.0001,
+        "batch_size": 32,
+        "dense_units": 64,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2469135802469136,
+        0.7530864197530864,
+        0.5432098765432098
+      ],
+      "mean_score": 0.514403,
+      "std_score": 0.207646,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 13.666667
+    },
+    {
+      "params": {
+        "learning_rate": 0.0005,
+        "dropout": 0.3,
+        "l2_weight": 0.001,
+        "batch_size": 16,
+        "dense_units": 128,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.30864197530864196,
+        0.691358024691358,
+        0.5432098765432098
+      ],
+      "mean_score": 0.514403,
+      "std_score": 0.157565,
+      "mean_best_val_accuracy": 0.594163,
+      "mean_epochs_ran": 15.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0005,
+        "dropout": 0.3,
+        "l2_weight": 0.001,
+        "batch_size": 32,
+        "dense_units": 64,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2345679012345679,
+        0.7407407407407407,
+        0.5679012345679013
+      ],
+      "mean_score": 0.514403,
+      "std_score": 0.210078,
+      "mean_best_val_accuracy": 0.5905,
+      "mean_epochs_ran": 15.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0005,
+        "dropout": 0.3,
+        "l2_weight": 0.001,
+        "batch_size": 32,
+        "dense_units": 128,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2345679012345679,
+        0.7407407407407407,
+        0.5555555555555556
+      ],
+      "mean_score": 0.510288,
+      "std_score": 0.209109,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 15.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0005,
+        "dropout": 0.3,
+        "l2_weight": 0.0001,
+        "batch_size": 32,
+        "dense_units": 128,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2469135802469136,
+        0.7901234567901235,
+        0.4444444444444445
+      ],
+      "mean_score": 0.493827,
+      "std_score": 0.224497,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 12.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0005,
+        "dropout": 0.5,
+        "l2_weight": 0.0001,
+        "batch_size": 32,
+        "dense_units": 64,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.23456790123456792,
+        0.7530864197530864,
+        0.4814814814814815
+      ],
+      "mean_score": 0.489712,
+      "std_score": 0.211764,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 12.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0005,
+        "dropout": 0.5,
+        "l2_weight": 0.001,
+        "batch_size": 16,
+        "dense_units": 128,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.23456790123456792,
+        0.691358024691358,
+        0.5432098765432098
+      ],
+      "mean_score": 0.489712,
+      "std_score": 0.190282,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 15.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0005,
+        "dropout": 0.5,
+        "l2_weight": 0.0001,
+        "batch_size": 32,
+        "dense_units": 128,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2345679012345679,
+        0.7654320987654322,
+        0.45679012345679015
+      ],
+      "mean_score": 0.485597,
+      "std_score": 0.21768,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 12.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0005,
+        "dropout": 0.5,
+        "l2_weight": 0.001,
+        "batch_size": 32,
+        "dense_units": 128,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2345679012345679,
+        0.654320987654321,
+        0.5555555555555556
+      ],
+      "mean_score": 0.481481,
+      "std_score": 0.17919,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 15.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0001,
+        "dropout": 0.3,
+        "l2_weight": 0.001,
+        "batch_size": 16,
+        "dense_units": 64,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2345679012345679,
+        0.41975308641975306,
+        0.5308641975308642
+      ],
+      "mean_score": 0.395062,
+      "std_score": 0.122216,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 15.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0001,
+        "dropout": 0.5,
+        "l2_weight": 0.001,
+        "batch_size": 16,
+        "dense_units": 64,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.23456790123456792,
+        0.3950617283950617,
+        0.5185185185185185
+      ],
+      "mean_score": 0.382716,
+      "std_score": 0.116251,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 15.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0001,
+        "dropout": 0.3,
+        "l2_weight": 0.001,
+        "batch_size": 16,
+        "dense_units": 128,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2222222222222222,
+        0.33333333333333337,
+        0.5432098765432098
+      ],
+      "mean_score": 0.366255,
+      "std_score": 0.133094,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 15.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0001,
+        "dropout": 0.5,
+        "l2_weight": 0.001,
+        "batch_size": 32,
+        "dense_units": 64,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2345679012345679,
+        0.33333333333333337,
+        0.5061728395061729
+      ],
+      "mean_score": 0.358025,
+      "std_score": 0.112248,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 15.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0001,
+        "dropout": 0.3,
+        "l2_weight": 0.001,
+        "batch_size": 32,
+        "dense_units": 64,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2345679012345679,
+        0.32098765432098764,
+        0.4938271604938272
+      ],
+      "mean_score": 0.349794,
+      "std_score": 0.107784,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 15.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0001,
+        "dropout": 0.5,
+        "l2_weight": 0.001,
+        "batch_size": 16,
+        "dense_units": 128,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2222222222222222,
+        0.308641975308642,
+        0.4814814814814815
+      ],
+      "mean_score": 0.337449,
+      "std_score": 0.107784,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 15.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0001,
+        "dropout": 0.3,
+        "l2_weight": 0.0001,
+        "batch_size": 32,
+        "dense_units": 64,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2345679012345679,
+        0.2962962962962963,
+        0.4691358024691358
+      ],
+      "mean_score": 0.333333,
+      "std_score": 0.099279,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 9.333333
+    },
+    {
+      "params": {
+        "learning_rate": 0.0001,
+        "dropout": 0.5,
+        "l2_weight": 0.0001,
+        "batch_size": 32,
+        "dense_units": 64,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2222222222222222,
+        0.2962962962962963,
+        0.4691358024691358
+      ],
+      "mean_score": 0.329218,
+      "std_score": 0.103455,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 9.666667
+    },
+    {
+      "params": {
+        "learning_rate": 0.0001,
+        "dropout": 0.3,
+        "l2_weight": 0.0001,
+        "batch_size": 16,
+        "dense_units": 64,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2222222222222222,
+        0.2839506172839506,
+        0.4691358024691358
+      ],
+      "mean_score": 0.325103,
+      "std_score": 0.104918,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 9.333333
+    },
+    {
+      "params": {
+        "learning_rate": 0.0001,
+        "dropout": 0.3,
+        "l2_weight": 0.0001,
+        "batch_size": 16,
+        "dense_units": 128,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.23456790123456792,
+        0.2839506172839506,
+        0.4444444444444444
+      ],
+      "mean_score": 0.320988,
+      "std_score": 0.089595,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 10.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0001,
+        "dropout": 0.5,
+        "l2_weight": 0.0001,
+        "batch_size": 16,
+        "dense_units": 64,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.23456790123456792,
+        0.2716049382716049,
+        0.45679012345679015
+      ],
+      "mean_score": 0.320988,
+      "std_score": 0.09721,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 9.666667
+    },
+    {
+      "params": {
+        "learning_rate": 0.0001,
+        "dropout": 0.5,
+        "l2_weight": 0.0001,
+        "batch_size": 16,
+        "dense_units": 128,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.20987654320987653,
+        0.2839506172839506,
+        0.4444444444444445
+      ],
+      "mean_score": 0.312757,
+      "std_score": 0.097904,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 10.333333
+    },
+    {
+      "params": {
+        "learning_rate": 0.0001,
+        "dropout": 0.3,
+        "l2_weight": 0.001,
+        "batch_size": 32,
+        "dense_units": 128,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2222222222222222,
+        0.2345679012345679,
+        0.45679012345679015
+      ],
+      "mean_score": 0.304527,
+      "std_score": 0.107784,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 15.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0001,
+        "dropout": 0.3,
+        "l2_weight": 0.0001,
+        "batch_size": 32,
+        "dense_units": 128,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2222222222222222,
+        0.20987654320987656,
+        0.45679012345679015
+      ],
+      "mean_score": 0.296296,
+      "std_score": 0.113598,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 10.666667
+    },
+    {
+      "params": {
+        "learning_rate": 0.0001,
+        "dropout": 0.5,
+        "l2_weight": 0.001,
+        "batch_size": 32,
+        "dense_units": 128,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2222222222222222,
+        0.2222222222222222,
+        0.4444444444444445
+      ],
+      "mean_score": 0.296296,
+      "std_score": 0.104757,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 15.0
+    },
+    {
+      "params": {
+        "learning_rate": 0.0001,
+        "dropout": 0.5,
+        "l2_weight": 0.0001,
+        "batch_size": 32,
+        "dense_units": 128,
+        "batch_norm": false,
+        "freeze_backbone": true,
+        "fine_tune_at": null
+      },
+      "fold_scores": [
+        0.2222222222222222,
+        0.20987654320987656,
+        0.4320987654320988
+      ],
+      "mean_score": 0.288066,
+      "std_score": 0.101971,
+      "mean_best_val_accuracy": 0.579511,
+      "mean_epochs_ran": 11.0
+    }
+  ],
+  "results_csv_path": "outputs\\novel\\P2_NOVEL_20260312_014139_v2\\nested_search\\cnn_baseline\\outer_fold_1\\inner_search_results.csv"
+}

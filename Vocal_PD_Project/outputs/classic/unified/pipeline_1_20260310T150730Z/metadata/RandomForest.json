@@ -1,0 +1,151 @@
+{
+  "model_name": "RandomForest",
+  "artifact_path": "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T150730Z\\models\\RandomForest.joblib",
+  "shap_dir": "C:\\FYP - Vocal PD Analysis\\Vocal_PD_Project\\outputs\\classic\\unified\\pipeline_1_20260310T150730Z\\shap\\RandomForest",
+  "feature_columns": [
+    "MFCC1",
+    "MFCC2",
+    "MFCC3",
+    "MFCC4",
+    "MFCC5",
+    "MFCC6",
+    "MFCC7",
+    "MFCC8",
+    "MFCC9",
+    "MFCC10",
+    "lpcv_lpc1",
+    "lpcv_lpc2",
+    "lpcv_lpc3",
+    "lpcv_lpc4",
+    "lpcv_lpc5",
+    "lpcv_lpc6",
+    "lpcv_lpc7",
+    "lpcv_lpc8",
+    "lpcv_lpc9",
+    "lpcv_lpc10",
+    "jitter_local",
+    "shimmer_local",
+    "hnr",
+    "f0_mean",
+    "rms_mean",
+    "zcr_mean",
+    "flo_hz",
+    "fhi_hz",
+    "jitter_abs",
+    "mdvp_rap",
+    "mdvp_rpq",
+    "dfa",
+    "ppe",
+    "spread1",
+    "spread2",
+    "rpde",
+    "d2",
+    "mdvp_apq",
+    "voiced_duration_sec",
+    "voiced_ratio"
+  ],
+  "use_age": false,
+  "use_sex": false,
+  "score_type": "predict_proba",
+  "selected_threshold": 0.35,
+  "threshold_metric": "f2",
+  "grid_refit_metric": "roc_auc",
+  "best_params": {
+    "clf__max_depth": 3,
+    "clf__max_features": "sqrt",
+    "clf__min_samples_leaf": 4,
+    "clf__min_samples_split": 2,
+    "clf__n_estimators": 500
+  },
+  "best_cv_score_full_data": 0.709375,
+  "n_grid_combinations": 36,
+  "nested_mean_metrics": {
+    "accuracy": 0.6279411764705882,
+    "precision": 0.6068253968253967,
+    "recall": 0.675,
+    "f1": 0.6365359477124183,
+    "f2": 0.6583981059590817,
+    "specificity": 0.5805555555555555,
+    "roc_auc": 0.6944444444444444
+  },
+  "nested_std_metrics": {
+    "accuracy": 0.12178832535909025,
+    "precision": 0.11280969243366941,
+    "recall": 0.1695582495781317,
+    "f1": 0.1356564879718805,
+    "f2": 0.15455723148413195,
+    "specificity": 0.10985399962936217,
+    "roc_auc": 0.1279927237997497
+  },
+  "oof_default_metrics": {
+    "accuracy": 0.6296296296296297,
+    "precision": 0.6136363636363636,
+    "recall": 0.675,
+    "f1": 0.6428571428571429,
+    "f2": 0.6617647058823529,
+    "specificity": 0.5853658536585366,
+    "tn": 24,
+    "fp": 17,
+    "fn": 13,
+    "tp": 27,
+    "roc_auc": 0.6847560975609757
+  },
+  "oof_selected_metrics": {
+    "accuracy": 0.6172839506172839,
+    "precision": 0.5633802816901409,
+    "recall": 1.0,
+    "f1": 0.7207207207207207,
+    "f2": 0.8658008658008658,
+    "specificity": 0.24390243902439024,
+    "tn": 10,
+    "fp": 31,
+    "fn": 0,
+    "tp": 40,
+    "roc_auc": 0.6847560975609757
+  },
+  "outer_best_params": [
+    {
+      "clf__max_depth": 5,
+      "clf__max_features": "sqrt",
+      "clf__min_samples_leaf": 2,
+      "clf__min_samples_split": 2,
+      "clf__n_estimators": 200
+    },
+    {
+      "clf__max_depth": null,
+      "clf__max_features": "sqrt",
+      "clf__min_samples_leaf": 1,
+      "clf__min_samples_split": 2,
+      "clf__n_estimators": 200
+    },
+    {
+      "clf__max_depth": null,
+      "clf__max_features": "sqrt",
+      "clf__min_samples_leaf": 1,
+      "clf__min_samples_split": 4,
+      "clf__n_estimators": 200
+    },
+    {
+      "clf__max_depth": 5,
+      "clf__max_features": "sqrt",
+      "clf__min_samples_leaf": 1,
+      "clf__min_samples_split": 4,
+      "clf__n_estimators": 200
+    },
+    {
+      "clf__max_depth": null,
+      "clf__max_features": "sqrt",
+      "clf__min_samples_leaf": 1,
+      "clf__min_samples_split": 2,
+      "clf__n_estimators": 500
+    }
+  ],
+  "outer_best_scores": [
+    0.6317460317460317,
+    0.6333333333333334,
+    0.6857142857142857,
+    0.7095238095238096,
+    0.7404761904761904
+  ],
+  "is_default": true
+}

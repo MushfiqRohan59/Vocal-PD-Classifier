@@ -1,0 +1,13 @@
+{
+  "model_name": "cnn_baseline",
+  "source": "mean_outer_fold_thresholds",
+  "selection_metric": null,
+  "aggregation_mode": "mean",
+  "evaluation_level": "file_level",
+  "thresholds": {
+    "default_threshold": 0.5,
+    "screening_threshold": 0.5038888132572173,
+    "balanced_threshold": 0.5035681283473968,
+    "selected_threshold": 0.5038888132572173
+  }
+}

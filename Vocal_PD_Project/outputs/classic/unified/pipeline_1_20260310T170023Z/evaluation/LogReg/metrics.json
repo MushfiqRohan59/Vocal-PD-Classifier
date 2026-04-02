@@ -1,0 +1,53 @@
+{
+  "model_name": "LogReg",
+  "score_type": "predict_proba",
+  "default_threshold": 0.5,
+  "selected_threshold": 3.801638260428945e-09,
+  "oof_default_metrics": {
+    "accuracy": 0.6790123456790124,
+    "precision": 0.6944444444444444,
+    "recall": 0.625,
+    "f1": 0.6578947368421053,
+    "f2": 0.6377551020408163,
+    "specificity": 0.7317073170731707,
+    "roc_auc": 0.7371951219512195
+  },
+  "oof_selected_metrics": {
+    "accuracy": 0.49382716049382713,
+    "precision": 0.49382716049382713,
+    "recall": 1.0,
+    "f1": 0.6611570247933884,
+    "f2": 0.8298755186721992,
+    "specificity": 0.0,
+    "roc_auc": 0.7371951219512195
+  },
+  "leaderboard_row": {
+    "model_name": "LogReg",
+    "score_type": "predict_proba",
+    "selected_threshold": 3.801638260428945e-09,
+    "outer_mean_roc_auc": 0.7461805555555555,
+    "outer_std_roc_auc": 0.11905925455704404,
+    "outer_mean_accuracy": 0.6772058823529411,
+    "outer_mean_precision": 0.6964285714285714,
+    "outer_mean_recall": 0.625,
+    "outer_mean_f1": 0.6583333333333333,
+    "outer_mean_f2": 0.6378205128205129,
+    "outer_mean_specificity": 0.7277777777777777,
+    "oof_default_accuracy": 0.6790123456790124,
+    "oof_default_precision": 0.6944444444444444,
+    "oof_default_recall": 0.625,
+    "oof_default_f1": 0.6578947368421053,
+    "oof_default_f2": 0.6377551020408163,
+    "oof_default_specificity": 0.7317073170731707,
+    "oof_default_roc_auc": 0.7371951219512195,
+    "oof_selected_accuracy": 0.49382716049382713,
+    "oof_selected_precision": 0.49382716049382713,
+    "oof_selected_recall": 1.0,
+    "oof_selected_f1": 0.6611570247933884,
+    "oof_selected_f2": 0.8298755186721992,
+    "oof_selected_specificity": 0.0,
+    "oof_selected_roc_auc": 0.7371951219512195,
+    "ranking_metric": "f2",
+    "ranking_value": 0.8298755186721992
+  }
+}

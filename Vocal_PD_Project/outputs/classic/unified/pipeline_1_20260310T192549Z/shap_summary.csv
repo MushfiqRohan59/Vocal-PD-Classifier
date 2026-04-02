@@ -1,0 +1,5 @@
+model_name,is_default,selected_threshold,top_global_feature,top_global_mean_abs_shap,evaluation_dir
+LogReg,False,0.11886713540809209,lpcv_lpc10,0.07669255673028037,C:\FYP - Vocal PD Analysis\Vocal_PD_Project\outputs\classic\unified\pipeline_1_20260310T192549Z\evaluation\LogReg
+SVM_RBF,False,0.2764776232428079,lpcv_lpc10,0.0012021686617958425,C:\FYP - Vocal PD Analysis\Vocal_PD_Project\outputs\classic\unified\pipeline_1_20260310T192549Z\evaluation\SVM_RBF
+RandomForest,True,0.28700000000000003,MFCC10_var,0.04343920135032047,C:\FYP - Vocal PD Analysis\Vocal_PD_Project\outputs\classic\unified\pipeline_1_20260310T192549Z\evaluation\RandomForest
+XGBoost,False,0.051740504801273346,MFCC10_var,1.1918446752760146,C:\FYP - Vocal PD Analysis\Vocal_PD_Project\outputs\classic\unified\pipeline_1_20260310T192549Z\evaluation\XGBoost

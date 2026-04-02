@@ -1,0 +1,100 @@
+{
+  "row_id": 67,
+  "case_type": "missed_pd",
+  "y_true": 1,
+  "y_pred": 0,
+  "y_score": 0.05441628396511078,
+  "expected_value": -0.004023334011435509,
+  "top_features": [
+    {
+      "feature": "rpde",
+      "feature_value": 0.931784210241728,
+      "shap_value": 0.5808503031730652,
+      "abs_shap": 0.5808503031730652
+    },
+    {
+      "feature": "lpcv_lpc10",
+      "feature_value": 0.0050273061583117,
+      "shap_value": -0.5271914005279541,
+      "abs_shap": 0.5271914005279541
+    },
+    {
+      "feature": "mdvp_rap",
+      "feature_value": 0.0016396587424097,
+      "shap_value": 0.2721247673034668,
+      "abs_shap": 0.2721247673034668
+    },
+    {
+      "feature": "lpcv_lpc3",
+      "feature_value": 0.0783964918334832,
+      "shap_value": 0.24068917334079742,
+      "abs_shap": 0.24068917334079742
+    },
+    {
+      "feature": "spread1",
+      "feature_value": 0.0093195506468914,
+      "shap_value": 0.20006217062473297,
+      "abs_shap": 0.20006217062473297
+    },
+    {
+      "feature": "jitter_abs",
+      "feature_value": 1.6847260498505528e-05,
+      "shap_value": 0.19858616590499878,
+      "abs_shap": 0.19858616590499878
+    },
+    {
+      "feature": "f0_mean",
+      "feature_value": 176.51210385262723,
+      "shap_value": 0.15693500638008118,
+      "abs_shap": 0.15693500638008118
+    },
+    {
+      "feature": "MFCC10",
+      "feature_value": -0.398109723661912,
+      "shap_value": 0.14012877643108368,
+      "abs_shap": 0.14012877643108368
+    },
+    {
+      "feature": "spread2",
+      "feature_value": 0.0103724299669165,
+      "shap_value": -0.13237272202968597,
+      "abs_shap": 0.13237272202968597
+    },
+    {
+      "feature": "jitter_local",
+      "feature_value": 0.0029738582361471,
+      "shap_value": 0.12726081907749176,
+      "abs_shap": 0.12726081907749176
+    },
+    {
+      "feature": "MFCC5",
+      "feature_value": 0.854375220642927,
+      "shap_value": -0.1022212877869606,
+      "abs_shap": 0.1022212877869606
+    },
+    {
+      "feature": "MFCC1",
+      "feature_value": -3.36488604571915,
+      "shap_value": -0.10057386010885239,
+      "abs_shap": 0.10057386010885239
+    },
+    {
+      "feature": "shimmer_local",
+      "feature_value": 0.036879826486186,
+      "shap_value": 0.09845145791769028,
+      "abs_shap": 0.09845145791769028
+    },
+    {
+      "feature": "MFCC8",
+      "feature_value": 0.164910648256904,
+      "shap_value": 0.09423316270112991,
+      "abs_shap": 0.09423316270112991
+    },
+    {
+      "feature": "voiced_ratio",
+      "feature_value": 0.6060606060606061,
+      "shap_value": -0.06802953779697418,
+      "abs_shap": 0.06802953779697418
+    }
+  ]
+}

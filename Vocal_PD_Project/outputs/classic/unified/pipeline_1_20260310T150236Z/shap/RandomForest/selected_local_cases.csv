@@ -1,0 +1,4 @@
+row_id,outer_fold,y_true,y_score,y_pred_default,y_pred_selected,y_pred,case_type,margin_to_threshold
+52,2,1,0.8,1,1,1,correct_pd,0.42000000000000004
+10,4,0,0.17649319339458217,0,0,0,correct_control,0.20350680660541784
+45,5,1,0.3289121024039854,0,0,0,missed_pd,0.05108789759601462

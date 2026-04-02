@@ -1,0 +1,118 @@
+{
+  "model_name": "inceptionv3_transfer",
+  "selected_final_params": {
+    "learning_rate": 0.0001,
+    "dropout": 0.5,
+    "l2_weight": 0.0001,
+    "batch_size": 32,
+    "dense_units": 128,
+    "batch_norm": false,
+    "freeze_backbone": false,
+    "fine_tune_at": null
+  },
+  "selection_metric": null,
+  "best_params_by_fold": [
+    {
+      "learning_rate": 0.0001,
+      "dropout": 0.5,
+      "l2_weight": 0.0001,
+      "batch_size": 32,
+      "dense_units": 128,
+      "batch_norm": false,
+      "freeze_backbone": false,
+      "fine_tune_at": null
+    },
+    {
+      "learning_rate": 0.0001,
+      "dropout": 0.5,
+      "l2_weight": 0.0001,
+      "batch_size": 32,
+      "dense_units": 128,
+      "batch_norm": false,
+      "freeze_backbone": false,
+      "fine_tune_at": null
+    },
+    {
+      "learning_rate": 0.0001,
+      "dropout": 0.5,
+      "l2_weight": 0.0001,
+      "batch_size": 32,
+      "dense_units": 128,
+      "batch_norm": false,
+      "freeze_backbone": false,
+      "fine_tune_at": null
+    },
+    {
+      "learning_rate": 0.0001,
+      "dropout": 0.5,
+      "l2_weight": 0.0001,
+      "batch_size": 32,
+      "dense_units": 128,
+      "batch_norm": false,
+      "freeze_backbone": false,
+      "fine_tune_at": null
+    },
+    {
+      "learning_rate": 0.0001,
+      "dropout": 0.5,
+      "l2_weight": 0.0001,
+      "batch_size": 32,
+      "dense_units": 128,
+      "batch_norm": false,
+      "freeze_backbone": false,
+      "fine_tune_at": null
+    }
+  ],
+  "final_refit_training_summary": {
+    "epochs_ran": 40,
+    "best_epoch": null,
+    "best_val_accuracy": null,
+    "final_train_loss": 0.024196,
+    "final_val_loss": null,
+    "final_train_accuracy": 1.0,
+    "final_val_accuracy": null,
+    "checkpoint_path": "outputs\\novel\\P2_NOVEL_20260313_185626_v2\\models\\inceptionv3_transfer\\serving_model.keras",
+    "history_path": "outputs\\novel\\P2_NOVEL_20260313_185626_v2\\models\\inceptionv3_transfer\\serving_history.csv",
+    "is_final_refit": true,
+    "used_validation": false,
+    "final_model_path": "outputs\\novel\\P2_NOVEL_20260313_185626_v2\\models\\inceptionv3_transfer\\serving_model.keras",
+    "monitor_used": "loss"
+  },
+  "input_shape": [
+    20,
+    128,
+    1
+  ],
+  "preprocessing": {
+    "sr": 8000,
+    "duration_sec": 1.5,
+    "n_mels": 128,
+    "n_fft": 1024,
+    "hop_length": 615,
+    "noise_reduction": true,
+    "input_shape": [
+      20,
+      128,
+      1
+    ],
+    "wav_augmentation_enabled": true,
+    "spec_augmentation_enabled": true,
+    "aggregation_mode": "mean",
+    "specificity_floor": 0.25,
+    "learning_rate": 0.0001,
+    "batch_size": 32,
+    "dropout": 0.5,
+    "l2_weight": 0.0001,
+    "dense_units": 128,
+    "use_batch_norm": false,
+    "freeze_backbone": false,
+    "fine_tune_at": null,
+    "models_to_run": [
+      "cnn_baseline",
+      "cnn_bilstm",
+      "inceptionv3_transfer"
+    ]
+  },
+  "gradcam_target_layer": "gradcam_target",
+  "serving_model_path": "serving_model.keras"
+}
